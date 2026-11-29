@@ -1,0 +1,2138 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LÊ NGUYỄN PHÚC THỊNH | bo</title>
+
+  <!-- Phông chữ hỗ trợ đầy đủ tiếng Việt: nét viết tay cho lời chào & sans-serif hiện đại -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Dancing+Script:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* ==========================================================================
+       1. BIẾN CHỦ ĐỀ SÁNG / TỐI & PHONG CÁCH LIQUID GLASS
+       ========================================================================== */
+    :root {
+      --font-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      --font-script: "Dancing Script", "Segoe Script", "Brush Script MT", cursive;
+
+      /* Chế độ Tối (mặc định) */
+      --bg-base: #050608;
+      --text-primary: #f5f7fa;
+      --text-secondary: rgba(245, 247, 250, 0.78);
+      --text-muted: rgba(245, 247, 250, 0.54);
+
+      --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.085) 0%, rgba(255, 255, 255, 0.025) 100%);
+      --glass-bg-elevated: linear-gradient(140deg, rgba(22, 26, 34, 0.86) 0%, rgba(9, 11, 16, 0.82) 100%);
+      --glass-sub-bg: rgba(255, 255, 255, 0.04);
+      --glass-media-bg: rgba(255, 255, 255, 0.03);
+      --glass-border: rgba(255, 255, 255, 0.16);
+      --glass-border-hover: rgba(255, 255, 255, 0.46);
+      --glass-border-zoom: rgba(255, 255, 255, 0.62);
+      --glass-highlight: rgba(255, 255, 255, 0.24);
+      --glass-sheen: rgba(255, 255, 255, 0.14);
+      --glass-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.22),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.05);
+      --glass-shadow-hover:
+        0 26px 60px rgba(0, 0, 0, 0.65),
+        0 0 24px rgba(255, 255, 255, 0.09),
+        inset 0 1px 0 rgba(255, 255, 255, 0.34);
+
+      --nav-bg: rgba(12, 14, 19, 0.56);
+      --nav-pill-active: rgba(255, 255, 255, 0.14);
+      --table-head-bg: rgba(255, 255, 255, 0.075);
+      --table-row-hover: rgba(255, 255, 255, 0.03);
+      --table-cell-hover: rgba(255, 255, 255, 0.10);
+      --table-divider: rgba(255, 255, 255, 0.13);
+
+      --hero-stroke: #ffffff;
+      --hero-fill: #ffffff;
+      --zoom-dim: rgba(4, 5, 8, 0.72);
+      --accent-line: rgba(255, 255, 255, 0.28);
+    }
+
+    html[data-theme="light"] {
+      /* Chế độ Sáng tối giản: nền sáng, chữ đen, viền đen rõ nét */
+      --bg-base: #f3f5f8;
+      --text-primary: #090b0f;
+      --text-secondary: rgba(9, 11, 15, 0.80);
+      --text-muted: rgba(9, 11, 15, 0.58);
+
+      --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.76) 0%, rgba(255, 255, 255, 0.44) 100%);
+      --glass-bg-elevated: linear-gradient(140deg, rgba(255, 255, 255, 0.92) 0%, rgba(244, 246, 250, 0.86) 100%);
+      --glass-sub-bg: rgba(255, 255, 255, 0.55);
+      --glass-media-bg: rgba(10, 12, 16, 0.035);
+      --glass-border: rgba(9, 11, 15, 0.30);
+      --glass-border-hover: rgba(9, 11, 15, 0.78);
+      --glass-border-zoom: rgba(9, 11, 15, 0.90);
+      --glass-highlight: rgba(255, 255, 255, 0.95);
+      --glass-sheen: rgba(9, 11, 15, 0.06);
+      --glass-shadow:
+        0 18px 42px rgba(9, 11, 15, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95),
+        inset 0 -1px 0 rgba(9, 11, 15, 0.08);
+      --glass-shadow-hover:
+        0 24px 56px rgba(9, 11, 15, 0.16),
+        0 0 0 1px rgba(9, 11, 15, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 1);
+
+      --nav-bg: rgba(255, 255, 255, 0.68);
+      --nav-pill-active: rgba(9, 11, 15, 0.10);
+      --table-head-bg: rgba(9, 11, 15, 0.065);
+      --table-row-hover: rgba(9, 11, 15, 0.025);
+      --table-cell-hover: rgba(9, 11, 15, 0.075);
+      --table-divider: rgba(9, 11, 15, 0.24);
+
+      --hero-stroke: #090b0f;
+      --hero-fill: #090b0f;
+      --zoom-dim: rgba(232, 236, 242, 0.72);
+      --accent-line: rgba(9, 11, 15, 0.35);
+    }
+
+    /* ==========================================================================
+       2. THIẾT LẬP CƠ BẢN & BỐ CỤC CHUNG
+       ========================================================================== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      transition: background-color 0.45s ease, color 0.35s ease;
+    }
+
+    body {
+      position: relative;
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.65;
+      color: var(--text-primary);
+      background-color: transparent;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Tránh kéo chọn chữ ngoài ý muốn khi nhấp phóng to */
+    .no-select-on-zoom {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Hình nền Canvas Topography toàn trang */
+    #topo-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    /* Khung bao nội dung chính nằm trên canvas (không đặt z-index để không khóa ngữ cảnh xếp lớp của hiệu ứng zoom) */
+    .page-shell {
+      position: relative;
+    }
+
+    .container {
+      width: min(1140px, 92vw);
+      margin-inline: auto;
+    }
+
+    /* ==========================================================================
+       3. LỚP KÍNH LIQUID GLASS TÁI SỬ DỤNG
+       ========================================================================== */
+    .liquid-glass {
+      position: relative;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 26px;
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      box-shadow: var(--glass-shadow);
+      transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        background 0.35s ease,
+        color 0.35s ease;
+    }
+
+    /* Ánh sáng phản chiếu tinh tế trên bề mặt kính khi di chuột qua */
+    .liquid-glass::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(
+        420px circle at var(--mx, 50%) var(--my, 20%),
+        var(--glass-sheen),
+        transparent 62%
+      );
+      transition: opacity 0.35s ease;
+      z-index: 0;
+    }
+
+    .liquid-glass > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .liquid-glass:hover {
+      border-color: var(--glass-border-hover);
+      box-shadow: var(--glass-shadow-hover);
+    }
+
+    .liquid-glass:hover::before {
+      opacity: 1;
+    }
+
+    [data-zoomable] {
+      cursor: zoom-in;
+    }
+
+    /* ==========================================================================
+       4. THANH ĐIỀU HƯỚNG CỐ ĐỊNH (NAVIGATION BAR)
+       ========================================================================== */
+    .navbar-wrap {
+      position: fixed;
+      top: 14px;
+      left: 0;
+      right: 0;
+      z-index: 900;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .navbar {
+      pointer-events: auto;
+      width: min(1140px, 94vw);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: var(--nav-bg);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      box-shadow: var(--glass-shadow);
+      transition: border-color 0.35s ease, background 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .navbar:hover {
+      border-color: var(--glass-border-hover);
+    }
+
+    /* Logo + chữ viết tắt "bo" bên trái */
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-primary);
+      padding: 3px 10px 3px 4px;
+      border-radius: 999px;
+      flex-shrink: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .brand:hover {
+      opacity: 0.85;
+    }
+
+    .brand-logo {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 10px;
+      border: 1px solid var(--glass-border);
+      display: block;
+    }
+
+    .brand-text {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: lowercase; /* Luôn giữ nguyên chữ thường "bo" */
+      color: var(--text-primary);
+      line-height: 1;
+    }
+
+    /* Các liên kết điều hướng ở giữa/phải */
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--text-secondary);
+      border: 1px solid transparent;
+      transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover,
+    .nav-link.is-active {
+      color: var(--text-primary);
+      background-color: var(--nav-pill-active);
+      border-color: var(--glass-border);
+    }
+
+    /* Công tắc chuyển đổi Sáng / Tối */
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass-sub-bg);
+      color: var(--text-primary);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--glass-border-hover);
+      background: var(--nav-pill-active);
+      transform: scale(1.06);
+    }
+
+    .theme-toggle svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .icon-sun {
+      display: none;
+    }
+    .icon-moon {
+      display: block;
+    }
+    html[data-theme="light"] .icon-sun {
+      display: block;
+    }
+    html[data-theme="light"] .icon-moon {
+      display: none;
+    }
+
+    /* Nút menu di động */
+    .mobile-menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass-sub-bg);
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .mobile-menu-btn:hover {
+      border-color: var(--glass-border-hover);
+    }
+
+    .mobile-drawer {
+      pointer-events: auto;
+      display: none;
+      width: min(1140px, 94vw);
+      margin-top: 8px;
+      padding: 12px;
+      border-radius: 22px;
+      background: var(--glass-bg-elevated);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(26px) saturate(180%);
+      -webkit-backdrop-filter: blur(26px) saturate(180%);
+      box-shadow: var(--glass-shadow);
+    }
+
+    .mobile-drawer.is-open {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    /* ==========================================================================
+       5. CÁC MỤC CHÍNH & TIÊU ĐỀ MỤC (LUÔN IN HOA)
+       ========================================================================== */
+    .section {
+      padding: 74px 0;
+      scroll-margin-top: 84px;
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 36px;
+      gap: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(1.55rem, 3vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .section-line {
+      width: 56px;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--accent-line);
+    }
+
+    /* ==========================================================================
+       6. TRANG ĐẦU: TRANG CHỦ & HIỆU ỨNG CHẠY NÉT CHỮ SVG (IPHONE STYLE)
+       ========================================================================== */
+    .hero-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 108px 0 64px;
+    }
+
+    .hero-card {
+      width: 100%;
+      padding: clamp(32px, 6vw, 68px) clamp(18px, 4vw, 48px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero-title-wrap {
+      width: 100%;
+      max-width: 1020px;
+      margin-inline: auto;
+    }
+
+    .hero-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }
+
+    .hero-text-script {
+      font-family: var(--font-script);
+      font-size: 76px;
+      font-weight: 600;
+      fill: var(--hero-fill);
+      stroke: var(--hero-stroke);
+      stroke-width: 1.35px;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .hero-text-bridge {
+      font-family: var(--font-sans);
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 0.36em;
+      fill: var(--hero-fill);
+      stroke: var(--hero-stroke);
+      stroke-width: 1px;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .hero-text-name {
+      font-family: var(--font-sans);
+      font-size: 62px;
+      font-weight: 800;
+      letter-spacing: 0.055em;
+      fill: var(--hero-fill);
+      stroke: var(--hero-stroke);
+      stroke-width: 1.4px;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Trạng thái chạy nét chữ SVG 1 lần khi tải trang */
+    .hero-glyph {
+      fill-opacity: 0;
+      stroke-opacity: 1;
+      transition: fill 0.35s ease, stroke 0.35s ease;
+    }
+
+    .hero-glyph:not(.animate-stroke) {
+      opacity: 0;
+    }
+
+    .hero-glyph.animate-stroke {
+      animation-name: strokeDrawIn;
+      animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+      animation-fill-mode: forwards;
+    }
+
+    @keyframes strokeDrawIn {
+      0% {
+        stroke-dashoffset: var(--dash-len, 520);
+        fill-opacity: 0;
+        stroke-opacity: 0.95;
+      }
+      62% {
+        stroke-dashoffset: 0;
+        fill-opacity: 0;
+        stroke-opacity: 1;
+      }
+      100% {
+        stroke-dashoffset: 0;
+        fill-opacity: 1;
+        stroke-opacity: 0;
+      }
+    }
+
+    /* Gợi ý cuộn nhẹ tinh tế */
+    .hero-scroll-hint {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      text-decoration: none;
+      opacity: 0;
+      animation: fadeUpSimple 0.8s ease 2.2s forwards;
+      transition: color 0.25s ease;
+    }
+
+    .hero-scroll-hint:hover {
+      color: var(--text-primary);
+    }
+
+    @keyframes fadeUpSimple {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ==========================================================================
+       7. MỤC 1: GIỚI THIỆU
+       ========================================================================== */
+    .about-glass {
+      padding: clamp(24px, 4vw, 42px);
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: clamp(24px, 4vw, 44px);
+      align-items: center;
+    }
+
+    .about-info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .about-info-item {
+      padding: 13px 16px;
+      border-radius: 16px;
+      background: var(--glass-sub-bg);
+      border: 1px solid var(--glass-border);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      transition: border-color 0.3s ease, background-color 0.3s ease;
+    }
+
+    .about-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .about-value {
+      font-size: 1.02rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .about-media-frame {
+      width: fit-content;
+      max-width: 100%;
+      margin-inline: auto;
+      padding: 0;
+      border-radius: 20px;
+      background: transparent;
+      border: 1px solid var(--glass-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .about-photo {
+      width: 100%;
+      height: auto;
+      max-height: 430px;
+      object-fit: contain;
+      border-radius: 19px;
+      display: block;
+    }
+
+    /* ==========================================================================
+       8. MỤC 2: Sở thích
+       ========================================================================== */
+    .hobbies-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      align-items: start;
+    }
+
+    .hobby-card {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hobby-card--music {
+      grid-column: 1 / -1;
+    }
+
+    .hobby-title {
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      text-align: center;
+    }
+
+    .spotify-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .spotify-frame-box {
+      padding: 8px;
+      border-radius: 18px;
+      background: var(--glass-media-bg);
+      border: 1px solid var(--glass-border);
+    }
+
+    .spotify-frame-box iframe {
+      display: block;
+      width: 100%;
+      height: 152px;
+      border: 0;
+      border-radius: 12px;
+    }
+
+    .hobby-media-box {
+      width: 100%;
+      height: auto;
+      padding: 0;
+      border-radius: 18px;
+      background: transparent;
+      border: 1px solid var(--glass-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hobby-img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      border-radius: 17px;
+      display: block;
+    }
+
+    /* ==========================================================================
+       9. MỤC 3: THỜI GIAN BIỂU
+       ========================================================================== */
+    .schedule-glass {
+      padding: 18px;
+      overflow: hidden;
+    }
+
+    .schedule-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-radius: 18px;
+      border: 1px solid var(--table-divider);
+    }
+
+    .schedule-table {
+      width: 100%;
+      min-width: 960px;
+      border-collapse: collapse;
+      text-align: center;
+      font-size: 0.87rem;
+    }
+
+    .schedule-table thead th {
+      padding: 14px 12px;
+      background: var(--table-head-bg);
+      color: var(--text-primary);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--table-divider);
+      border-right: 1px solid var(--table-divider);
+      white-space: nowrap;
+    }
+
+    .schedule-table thead th:last-child {
+      border-right: none;
+    }
+
+    .schedule-table tbody th,
+    .schedule-table tbody td {
+      padding: 13px 10px;
+      border-bottom: 1px solid var(--table-divider);
+      border-right: 1px solid var(--table-divider);
+      vertical-align: middle;
+      color: var(--text-secondary);
+      transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        box-shadow 0.25s ease;
+    }
+
+    .schedule-table tbody tr:last-child th,
+    .schedule-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .schedule-table tbody td:last-child {
+      border-right: none;
+    }
+
+    .schedule-table tbody th {
+      font-weight: 700;
+      color: var(--text-primary);
+      background: var(--table-head-bg);
+      white-space: nowrap;
+    }
+
+    .schedule-table [data-zoom-cell] {
+      cursor: zoom-in;
+      transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        box-shadow 0.25s ease;
+    }
+
+    .schedule-table [data-zoom-cell]:hover {
+      background-color: var(--table-cell-hover);
+      color: var(--text-primary);
+      box-shadow: inset 0 0 0 1px var(--glass-border-hover);
+    }
+
+    .schedule-table [data-zoom-cell].is-cell-source {
+      background-color: var(--table-cell-hover);
+      box-shadow: inset 0 0 0 1.5px var(--glass-border-zoom);
+    }
+
+    /* ==========================================================================
+       10. MỤC 4: LIÊN HỆ & CHÂN TRANG
+       ========================================================================== */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .contact-panel {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .contact-panel-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      text-align: center;
+    }
+
+    .social-icons-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .social-btn {
+      width: 60px;
+      height: 60px;
+      border-radius: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-primary);
+      background: var(--glass-sub-bg);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
+      box-shadow: var(--glass-shadow);
+      text-decoration: none;
+      transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        background-color 0.25s ease,
+        box-shadow 0.25s ease;
+    }
+
+    .social-btn:hover {
+      transform: translateY(-4px) scale(1.06);
+      border-color: var(--glass-border-hover);
+      background: var(--nav-pill-active);
+      box-shadow: var(--glass-shadow-hover);
+    }
+
+    .social-btn svg {
+      width: 26px;
+      height: 26px;
+      fill: currentColor;
+    }
+
+    .direct-contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-card {
+      padding: 18px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .contact-card-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .contact-card-value {
+      font-size: 1.04rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    .site-footer {
+      padding: 36px 0 54px;
+    }
+
+    .footer-glass {
+      padding: 28px 24px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-quote {
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--text-secondary);
+      max-width: 680px;
+    }
+
+    .footer-copy {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       11. HIỆU ỨNG PHÓNG TO KHI NHẤN (CLICK-TO-ZOOM)
+       ========================================================================== */
+    .zoom-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1100;
+      background: var(--zoom-dim);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .zoom-backdrop.is-active {
+      opacity: 1;
+      pointer-events: auto;
+      cursor: zoom-out;
+    }
+
+    /* Thẻ được phóng to giữ nguyên nút DOM, không làm tải lại trình phát Spotify */
+    .is-zoomed-card {
+      z-index: 1200 !important;
+      background: var(--glass-bg-elevated) !important;
+      border-color: var(--glass-border-zoom) !important;
+      box-shadow:
+        0 34px 90px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 var(--glass-highlight) !important;
+      cursor: zoom-out !important;
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, background 0.3s ease !important;
+    }
+
+    .zoom-spacer {
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    /* Sân khấu phóng to dành riêng cho từng ô Thời gian biểu */
+    .zoom-cell-stage {
+      position: fixed;
+      z-index: 1200;
+      left: 50%;
+      top: 50%;
+      width: min(460px, 88vw);
+      min-height: 150px;
+      padding: 28px 26px;
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: clamp(1.08rem, 2.2vw, 1.32rem);
+      font-weight: 600;
+      line-height: 1.6;
+      color: var(--text-primary);
+      background: var(--glass-bg-elevated);
+      border: 1.5px solid var(--glass-border-zoom);
+      border-radius: 24px;
+      backdrop-filter: blur(26px) saturate(180%);
+      -webkit-backdrop-filter: blur(26px) saturate(180%);
+      box-shadow:
+        0 34px 90px rgba(0, 0, 0, 0.42),
+        inset 0 1px 0 var(--glass-highlight);
+      cursor: zoom-out;
+      transform-origin: center center;
+      transition:
+        transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.28s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease;
+    }
+
+    .zoom-cell-stage.is-visible {
+      display: flex;
+    }
+
+    .zoom-cell-meta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--glass-sub-bg);
+      border: 1px solid var(--glass-border);
+    }
+
+    .zoom-cell-content {
+      font-size: clamp(1.12rem, 2.3vw, 1.38rem);
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* ==========================================================================
+       12. TƯƠNG THÍCH MÀN HÌNH NHỎ (RESPONSIVE)
+       ========================================================================== */
+    @media (max-width: 960px) {
+      .nav-links {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .about-glass {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .about-photo {
+        max-height: 290px;
+      }
+
+      .spotify-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .section {
+        padding: 54px 0;
+      }
+
+      .hobbies-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-card {
+        padding: 36px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Nền đường vân địa hình Topography kết hợp nhịp LED đồng bộ -->
+  <canvas id="topo-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-shell">
+    <!-- ========================================================================
+         THANH ĐIỀU HƯỚNG CỐ ĐỊNH
+         ======================================================================== -->
+    <header class="navbar-wrap">
+      <nav class="navbar" aria-label="Điều hướng chính">
+        <!-- Logo bên trái kèm chữ viết tắt "bo" -->
+        <a href="#trang-chu" class="brand" aria-label="Trang chủ bo">
+          <img
+            class="brand-logo"
+            src="https://i.pinimg.com/736x/80/69/18/8069186b84a4b234797fcf826ebbf5b5.jpg"
+            alt="Logo bo"
+            referrerpolicy="no-referrer"
+          />
+          <span class="brand-text">bo</span>
+        </a>
+
+        <!-- Liên kết điều hướng & công tắc Chế độ Sáng/Tối -->
+        <div class="nav-right">
+          <ul class="nav-links">
+            <li><a class="nav-link is-active" href="#trang-chu">TRANG CHỦ</a></li>
+            <li><a class="nav-link" href="#gioi-thieu">GIỚI THIỆU</a></li>
+            <li><a class="nav-link" href="#so-thich">SỞ THÍCH</a></li>
+            <li><a class="nav-link" href="#thoi-gian-bieu">THỜI GIAN BIỂU</a></li>
+            <li><a class="nav-link" href="#lien-he">LIÊN HỆ</a></li>
+          </ul>
+
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Chuyển đổi chế độ Sáng hoặc Tối"
+            title="Chuyển đổi chế độ Sáng / Tối"
+          >
+            <!-- Biểu tượng Mặt trăng (Chế độ Tối) -->
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <!-- Biểu tượng Mặt trời (Chế độ Sáng) -->
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="6.34" y1="17.66" x2="4.93" y2="19.07"></line>
+              <line x1="19.07" y1="4.93" x2="17.66" y2="6.34"></line>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Mở menu điều hướng"
+            aria-expanded="false"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Menu thả xuống trên thiết bị di động -->
+      <div class="mobile-drawer" id="mobile-drawer">
+        <a class="nav-link" href="#trang-chu">TRANG CHỦ</a>
+        <a class="nav-link" href="#gioi-thieu">GIỚI THIỆU</a>
+        <a class="nav-link" href="#so-thich">SỞ THÍCH</a>
+        <a class="nav-link" href="#thoi-gian-bieu">THỜI GIAN BIỂU</a>
+        <a class="nav-link" href="#lien-he">LIÊN HỆ</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ======================================================================
+           TRANG ĐẦU: TRANG CHỦ
+           ====================================================================== -->
+      <section id="trang-chu" class="hero-section">
+        <div class="container">
+          <div class="liquid-glass hero-card">
+            <h1 class="hero-title-wrap" aria-label="Xin chào, MÌNH LÀ LÊ NGUYỄN PHÚC THỊNH">
+              <!-- SVG tự động vẽ từng nét chữ mượt mà 1 lần khi tải trang; LÊ NGUYỄN PHÚC THỊNH luôn nằm giữa dòng phía dưới -->
+              <svg
+                id="hero-svg"
+                class="hero-svg"
+                viewBox="0 0 1160 320"
+                role="img"
+                aria-label="Xin chào, MÌNH LÀ LÊ NGUYỄN PHÚC THỊNH"
+              >
+                <g id="hero-line-1">
+                  <text class="hero-text-script hero-glyph" x="580" y="96" text-anchor="middle">Xin chào,</text>
+                </g>
+                <g id="hero-line-2">
+                  <text class="hero-text-bridge hero-glyph" x="580" y="162" text-anchor="middle">MÌNH LÀ</text>
+                </g>
+                <g id="hero-line-3">
+                  <text class="hero-text-name hero-glyph" x="580" y="254" text-anchor="middle">LÊ NGUYỄN PHÚC THỊNH</text>
+                </g>
+              </svg>
+            </h1>
+
+            <a href="#gioi-thieu" class="hero-scroll-hint" aria-label="Cuộn xuống mục Giới thiệu">
+              <span>KHÁM PHÁ</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           MỤC 1: GIỚI THIỆU
+           ====================================================================== -->
+      <section id="gioi-thieu" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">GIỚI THIỆU</h2>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+
+          <!-- Nhấn vào khung kính để phóng to mượt mà, không hiện nội dung phụ đè lên -->
+          <div class="liquid-glass about-glass no-select-on-zoom" data-zoomable>
+            <ul class="about-info-list">
+              <li class="about-info-item">
+                <span class="about-label">Họ và tên</span>
+                <span class="about-value">Lê Nguyễn Phúc Thịnh</span>
+              </li>
+              <li class="about-info-item">
+                <span class="about-label">Học vấn</span>
+                <span class="about-value">Học sinh lớp 12A03</span>
+              </li>
+              <li class="about-info-item">
+                <span class="about-label">Ngày sinh</span>
+                <span class="about-value">10/03/2009</span>
+              </li>
+              <li class="about-info-item">
+                <span class="about-label">Nơi ở</span>
+                <span class="about-value">366 đường Nguyễn Huệ, Xã Tư Nghĩa, tỉnh Quảng Ngãi</span>
+              </li>
+              <li class="about-info-item">
+                <span class="about-label">Định hướng</span>
+                <span class="about-value">Trở thành người có ích cho xã hội</span>
+              </li>
+            </ul>
+
+            <div class="about-media-frame">
+              <img
+                class="about-photo"
+                src="https://i.pinimg.com/736x/7e/96/08/7e9608686f98ac0092b1d6688f4de4df.jpg"
+                alt="Hình ảnh Lê Nguyễn Phúc Thịnh"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           MỤC 2: SỞ THÍCH
+           ====================================================================== -->
+      <section id="so-thich" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Sở thích</h2>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+
+          <div class="hobbies-grid">
+            <!-- 1. NGHE NHẠC — CÁC BÀI HÁT YÊU THÍCH -->
+            <article class="liquid-glass hobby-card hobby-card--music no-select-on-zoom" data-zoomable>
+              <h3 class="hobby-title">NGHE NHẠC — CÁC BÀI HÁT YÊU THÍCH</h3>
+              <div class="spotify-grid">
+                <div class="spotify-frame-box">
+                  <iframe
+                    title="Spotify Track 1"
+                    src="https://open.spotify.com/embed/track/4DjXEkTtn6X8yvo7szQGSL?utm_source=generator"
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy"
+                  ></iframe>
+                </div>
+                <div class="spotify-frame-box">
+                  <iframe
+                    title="Spotify Track 2"
+                    src="https://open.spotify.com/embed/track/3zKHaGy73QKLYJTXCGnxnN?utm_source=generator"
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy"
+                  ></iframe>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. THỂ THAO ĐIỆN TỬ -->
+            <article class="liquid-glass hobby-card no-select-on-zoom" data-zoomable>
+              <h3 class="hobby-title">THỂ THAO ĐIỆN TỬ</h3>
+              <div class="hobby-media-box">
+                <img
+                  class="hobby-img"
+                  src="https://i.pinimg.com/736x/28/a0/96/28a096e874b3a2878423132888e4d98a.jpg"
+                  alt="Thể thao điện tử"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </article>
+
+            <!-- 3. VÕ THUẬT -->
+            <article class="liquid-glass hobby-card no-select-on-zoom" data-zoomable>
+              <h3 class="hobby-title">VÕ THUẬT</h3>
+              <div class="hobby-media-box">
+                <img
+                  class="hobby-img"
+                  src="https://i.pinimg.com/736x/3c/1a/30/3c1a30cb6df2899336b3f7df70eb629a.jpg"
+                  alt="Võ thuật"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </article>
+
+            <!-- 4. NGỦ -->
+            <article class="liquid-glass hobby-card no-select-on-zoom" data-zoomable>
+              <h3 class="hobby-title">NGỦ</h3>
+              <div class="hobby-media-box">
+                <img
+                  class="hobby-img"
+                  src="https://i.pinimg.com/736x/60/f5/8c/60f58c5b2c7d6484bea40810e2b12ce8.jpg"
+                  alt="Ngủ"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </article>
+
+            <!-- 5. BÓNG ĐÁ -->
+            <article class="liquid-glass hobby-card no-select-on-zoom" data-zoomable>
+              <h3 class="hobby-title">BÓNG ĐÁ</h3>
+              <div class="hobby-media-box">
+                <img
+                  class="hobby-img"
+                  src="https://i.pinimg.com/736x/4f/2f/f3/4f2ff313978f54afdba45dd8f591473d.jpg"
+                  alt="Bóng đá"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           MỤC 3: THỜI GIAN BIỂU
+           ====================================================================== -->
+      <section id="thoi-gian-bieu" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">THỜI GIAN BIỂU</h2>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+
+          <div class="liquid-glass schedule-glass">
+            <div class="schedule-scroll">
+              <table class="schedule-table" aria-label="Thời gian biểu hằng tuần">
+                <thead>
+                  <tr>
+                    <th scope="col" data-zoom-cell>Khung giờ</th>
+                    <th scope="col" data-zoom-cell>Thứ 2</th>
+                    <th scope="col" data-zoom-cell>Thứ 3</th>
+                    <th scope="col" data-zoom-cell>Thứ 4</th>
+                    <th scope="col" data-zoom-cell>Thứ 5</th>
+                    <th scope="col" data-zoom-cell>Thứ 6</th>
+                    <th scope="col" data-zoom-cell>Thứ 7</th>
+                    <th scope="col" data-zoom-cell>Chủ nhật</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row" data-zoom-cell>06:30 – 11:30</th>
+                    <td data-zoom-cell>Dậy, ăn sáng &amp; Học chính khóa</td>
+                    <td data-zoom-cell>Dậy, ăn sáng &amp; Học chính khóa</td>
+                    <td data-zoom-cell>Dậy, ăn sáng &amp; Học chính khóa</td>
+                    <td data-zoom-cell>Dậy, ăn sáng &amp; Học chính khóa</td>
+                    <td data-zoom-cell>Dậy, ăn sáng &amp; Học chính khóa</td>
+                    <td data-zoom-cell>Dậy, ăn sáng &amp; Học chính khóa</td>
+                    <td data-zoom-cell>Ngủ bù (07:30), ăn sáng</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-zoom-cell>11:30 – 13:30</th>
+                    <td data-zoom-cell>Ăn trưa &amp; ngủ trưa</td>
+                    <td data-zoom-cell>Ăn trưa &amp; ngủ trưa</td>
+                    <td data-zoom-cell>Ăn trưa &amp; ngủ trưa</td>
+                    <td data-zoom-cell>Ăn trưa &amp; ngủ trưa</td>
+                    <td data-zoom-cell>Ăn trưa &amp; ngủ trưa</td>
+                    <td data-zoom-cell>Ăn trưa &amp; nghỉ ngơi</td>
+                    <td data-zoom-cell>Ăn trưa &amp; nghỉ ngơi</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-zoom-cell>13:30 – 17:00</th>
+                    <td data-zoom-cell>Học chiều / Học thêm (rảnh thì tự học ~1.5h)</td>
+                    <td data-zoom-cell>Học chiều / Học thêm (rảnh thì tự học ~1.5h)</td>
+                    <td data-zoom-cell>Học chiều / Học thêm (rảnh thì tự học ~1.5h)</td>
+                    <td data-zoom-cell>Học chiều / Học thêm (rảnh thì tự học ~1.5h)</td>
+                    <td data-zoom-cell>Học chiều / Học thêm (rảnh thì tự học ~1.5h)</td>
+                    <td data-zoom-cell>Nghỉ ngơi / Sở thích cá nhân</td>
+                    <td data-zoom-cell>Nghỉ ngơi hoàn toàn</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-zoom-cell>17:00 – 19:30</th>
+                    <td data-zoom-cell>Vận động / Tắm / Ăn tối</td>
+                    <td data-zoom-cell>Vận động / Tắm / Ăn tối</td>
+                    <td data-zoom-cell>Vận động / Tắm / Ăn tối</td>
+                    <td data-zoom-cell>Vận động / Tắm / Ăn tối</td>
+                    <td data-zoom-cell>Vận động / Tắm / Ăn tối</td>
+                    <td data-zoom-cell>Tắm / Ăn tối / Tự do</td>
+                    <td data-zoom-cell>Ăn tối / Thư giãn</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-zoom-cell>19:30 – 21:30</th>
+                    <td data-zoom-cell>Toán</td>
+                    <td data-zoom-cell>Lý – Hóa – Sinh (chọn 1 môn chính)</td>
+                    <td data-zoom-cell>Ngữ văn – Lịch sử (làm BTVN / đọc hiểu)</td>
+                    <td data-zoom-cell>Tiếng Anh</td>
+                    <td data-zoom-cell>Rà soát / BTVN còn tồn</td>
+                    <td data-zoom-cell>Tự do (xem phim, chơi game...)</td>
+                    <td data-zoom-cell>08:30 – 10:30: Làm đề / Ôn tổng hợp (Tối nghỉ)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-zoom-cell>21:30 – 23:00</th>
+                    <td data-zoom-cell>Thư giãn, soạn đồ &amp; Ngủ</td>
+                    <td data-zoom-cell>Thư giãn, soạn đồ &amp; Ngủ</td>
+                    <td data-zoom-cell>Thư giãn, soạn đồ &amp; Ngủ</td>
+                    <td data-zoom-cell>Thư giãn, soạn đồ &amp; Ngủ</td>
+                    <td data-zoom-cell>Thư giãn, soạn đồ &amp; Ngủ</td>
+                    <td data-zoom-cell>Tự do &amp; Ngủ</td>
+                    <td data-zoom-cell>Chuẩn bị tuần mới &amp; Ngủ</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           MỤC 4: LIÊN HỆ
+           ====================================================================== -->
+      <section id="lien-he" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">LIÊN HỆ</h2>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+
+          <div class="contact-layout">
+            <!-- Biểu tượng mạng xã hội -->
+            <div class="liquid-glass contact-panel no-select-on-zoom" data-zoomable>
+              <h3 class="contact-panel-title">MẠNG XÃ HỘI</h3>
+              <div class="social-icons-row">
+                <a
+                  class="social-btn"
+                  href="https://www.instagram.com/bothingzxe/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  title="Instagram"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                  </svg>
+                </a>
+
+                <a
+                  class="social-btn"
+                  href="https://discord.com/users/1056871281586348062"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Discord"
+                  title="Discord"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" />
+                  </svg>
+                </a>
+
+                <a
+                  class="social-btn"
+                  href="https://github.com/bocutu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  title="GitHub"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Thông tin liên lạc trực tiếp -->
+            <div class="direct-contact-list">
+              <div class="liquid-glass contact-card no-select-on-zoom" data-zoomable>
+                <span class="contact-card-label">SỐ ĐIỆN THOẠI</span>
+                <span class="contact-card-value">0984669357</span>
+              </div>
+
+              <div class="liquid-glass contact-card no-select-on-zoom" data-zoomable>
+                <span class="contact-card-label">EMAIL</span>
+                <span class="contact-card-value">boquangngai1003@protonmail.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========================================================================
+         CHÂN TRANG (FOOTER)
+         ======================================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="liquid-glass footer-glass no-select-on-zoom" data-zoomable>
+          <p class="footer-quote">
+            "Thép đã tôi trong lửa đỏ và nước lạnh, lúc đó thép trở nên không hề biết sợ."
+          </p>
+          <p class="footer-copy">© 2026 Trang web của Lê Nguyễn Phúc Thịnh</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Nền mờ & sân khấu hiển thị hiệu ứng Click-to-Zoom -->
+  <div id="zoom-backdrop" class="zoom-backdrop" aria-hidden="true"></div>
+  <div id="zoom-cell-stage" class="zoom-cell-stage" role="dialog" aria-modal="true" aria-label="Chi tiết ô thời gian biểu"></div>
+
+  <script>
+    /* ==========================================================================
+       1. QUẢN LÝ CHẾ ĐỘ SÁNG / TỐI (MẶC ĐỊNH: TỐI)
+       ========================================================================== */
+    (function initThemeManager() {
+      const root = document.documentElement;
+      const toggleBtn = document.getElementById("theme-toggle");
+
+      try {
+        const savedTheme = localStorage.getItem("bo-theme-mode");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          root.setAttribute("data-theme", savedTheme);
+        }
+      } catch (_) {
+        /* Bỏ qua nếu trình duyệt chặn localStorage khi mở trực tiếp qua file:// */
+      }
+
+      toggleBtn.addEventListener("click", () => {
+        const nextTheme = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+        root.setAttribute("data-theme", nextTheme);
+        try {
+          localStorage.setItem("bo-theme-mode", nextTheme);
+        } catch (_) {}
+      });
+    })();
+
+    /* ==========================================================================
+       2. MENU DI ĐỘNG & ĐÁNH DẤU MỤC ĐANG XEM TRÊN THANH ĐIỀU HƯỚNG
+       ========================================================================== */
+    (function initNavigation() {
+      const menuBtn = document.getElementById("mobile-menu-btn");
+      const drawer = document.getElementById("mobile-drawer");
+      const navLinks = Array.from(document.querySelectorAll(".nav-link"));
+
+      menuBtn.addEventListener("click", () => {
+        const isOpen = drawer.classList.toggle("is-open");
+        menuBtn.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      drawer.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          drawer.classList.remove("is-open");
+          menuBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      const sections = ["trang-chu", "gioi-thieu", "so-thich", "thoi-gian-bieu", "lien-he"]
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              const activeId = entry.target.id;
+              navLinks.forEach((link) => {
+                const match = link.getAttribute("href") === `#${activeId}`;
+                link.classList.toggle("is-active", match);
+              });
+            });
+          },
+          { rootMargin: "-35% 0px -50% 0px", threshold: 0 }
+        );
+        sections.forEach((sec) => observer.observe(sec));
+      }
+    })();
+
+    /* ==========================================================================
+       3. HIỆU ỨNG PHẢN CHIẾU ÁNH SÁNG LIQUID GLASS THEO VỊ TRÍ CON TRỎ
+       ========================================================================== */
+    (function initGlassSheen() {
+      const glassItems = document.querySelectorAll(".liquid-glass");
+      glassItems.forEach((el) => {
+        el.addEventListener("pointermove", (event) => {
+          const rect = el.getBoundingClientRect();
+          const x = ((event.clientX - rect.left) / rect.width) * 100;
+          const y = ((event.clientY - rect.top) / rect.height) * 100;
+          el.style.setProperty("--mx", `${x.toFixed(1)}%`);
+          el.style.setProperty("--my", `${y.toFixed(1)}%`);
+        });
+      });
+    })();
+
+    /* ==========================================================================
+       4. HIỆU ỨNG VẼ TỪNG NÉT CHỮ SVG KHỞI ĐỘNG (TỰ CHẠY 1 LẦN KHI TẢI TRANG)
+       ========================================================================== */
+    (function initHeroStrokeAnimation() {
+      const svgNS = "http://www.w3.org/2000/svg";
+      const linesConfig = [
+        { groupId: "hero-line-1", text: "Xin chào,", className: "hero-text-script", y: 96, startDelay: 0.12, step: 0.065, duration: 0.95, dashLen: 440 },
+        { groupId: "hero-line-2", text: "MÌNH LÀ", className: "hero-text-bridge", y: 162, startDelay: 0.68, step: 0.055, duration: 0.78, dashLen: 340 },
+        { groupId: "hero-line-3", text: "LÊ NGUYỄN PHÚC THỊNH", className: "hero-text-name", y: 254, startDelay: 1.05, step: 0.042, duration: 0.88, dashLen: 560 }
+      ];
+
+      function runAnimation() {
+        linesConfig.forEach((cfg) => {
+          const group = document.getElementById(cfg.groupId);
+          if (!group) return;
+          const baseText = group.querySelector("text");
+          if (!baseText) return;
+
+          const chars = Array.from(cfg.text);
+          let splitSucceeded = false;
+
+          try {
+            if (typeof baseText.getStartPositionOfChar === "function" && baseText.getNumberOfChars() === chars.length) {
+              const positions = chars.map((_, idx) => baseText.getStartPositionOfChar(idx).x);
+              const frag = document.createDocumentFragment();
+
+              chars.forEach((ch, idx) => {
+                if (ch === " ") return;
+                const glyph = document.createElementNS(svgNS, "text");
+                glyph.setAttribute("x", positions[idx].toFixed(2));
+                glyph.setAttribute("y", String(cfg.y));
+                glyph.setAttribute("class", `${cfg.className} hero-glyph animate-stroke`);
+                glyph.style.setProperty("--dash-len", String(cfg.dashLen));
+                glyph.style.strokeDasharray = String(cfg.dashLen);
+                glyph.style.strokeDashoffset = String(cfg.dashLen);
+                glyph.style.animationDuration = `${cfg.duration}s`;
+                glyph.style.animationDelay = `${(cfg.startDelay + idx * cfg.step).toFixed(3)}s`;
+                glyph.textContent = ch;
+                frag.appendChild(glyph);
+              });
+
+              group.innerHTML = "";
+              group.appendChild(frag);
+              splitSucceeded = true;
+            }
+          } catch (_) {
+            splitSucceeded = false;
+          }
+
+          /* Phương án dự phòng mượt mà nếu trình duyệt không hỗ trợ tách vị trí ký tự */
+          if (!splitSucceeded) {
+            const fallbackLen = 1400;
+            baseText.style.setProperty("--dash-len", String(fallbackLen));
+            baseText.style.strokeDasharray = String(fallbackLen);
+            baseText.style.strokeDashoffset = String(fallbackLen);
+            baseText.style.animationDuration = "1.4s";
+            baseText.style.animationDelay = `${cfg.startDelay}s`;
+            baseText.classList.add("animate-stroke");
+          }
+        });
+      }
+
+      /* Đợi font tải xong (hoặc tối đa 600ms) để đo chuẩn tọa độ từng ký tự */
+      let started = false;
+      const startOnce = () => {
+        if (started) return;
+        started = true;
+        runAnimation();
+      };
+
+      if (document.fonts && document.fonts.ready) {
+        Promise.race([
+          document.fonts.ready,
+          new Promise((resolve) => setTimeout(resolve, 450))
+        ]).then(startOnce);
+      } else {
+        window.addEventListener("DOMContentLoaded", startOnce);
+      }
+    })();
+
+    /* ==========================================================================
+       5. NỀN TOPOGRAPHY CHUYỂN ĐỘNG & NHỊP ÁNH SÁNG LED ĐỒNG BỘ (<canvas>)
+       ========================================================================== */
+    (function initTopographyCanvas() {
+      const canvas = document.getElementById("topo-canvas");
+      const ctx = canvas.getContext("2d", { alpha: false });
+      const root = document.documentElement;
+
+      /* Bộ tạo nhiễu Perlin 2D mượt mà cho đường đồng mức địa hình tự nhiên */
+      const perm = new Uint8Array(512);
+      const baseP = [
+        151,160,137,91,90,15,131,13,201,95,96,53,194,233,7,225,140,36,103,30,69,142,8,99,37,240,21,10,23,
+        190,6,148,247,120,234,75,0,26,197,62,94,252,219,203,117,35,11,32,57,177,33,88,237,149,56,87,174,20,
+        125,136,171,168,68,175,74,165,71,134,139,48,27,166,77,146,158,231,83,111,229,122,60,211,133,230,220,
+        105,92,41,55,46,245,40,244,102,143,54,65,25,63,161,1,216,80,73,209,76,132,187,208,89,18,169,200,196,
+        135,130,116,188,159,86,164,100,109,198,173,186,3,64,52,217,226,250,124,123,5,202,38,147,118,126,255,
+        82,85,212,207,206,59,227,47,16,58,17,182,189,28,42,223,183,170,213,119,248,152,2,44,154,163,70,221,
+        153,101,155,167,43,172,9,129,22,39,253,19,98,108,110,79,113,224,232,178,185,112,104,218,246,97,228,
+        251,34,242,193,238,210,144,12,191,179,162,241,81,51,145,235,249,14,239,107,49,192,214,31,181,199,106,
+        157,184,84,204,176,115,121,50,45,127,4,150,254,138,236,205,93,222,114,67,29,24,72,243,141,128,195,78,66,215,61,156,180
+      ];
+      for (let i = 0; i < 512; i++) perm[i] = baseP[i & 255];
+
+      const fade = (t) => t * t * t * (t * (t * 6 - 15) + 10);
+      const lerp = (a, b, t) => a + t * (b - a);
+      const grad = (hash, x, y) => {
+        const h = hash & 7;
+        const u = h < 4 ? x : y;
+        const v = h < 4 ? y : x;
+        return ((h & 1) ? -u : u) + ((h & 2) ? -2 * v : 2 * v);
+      };
+
+      function perlin2D(x, y) {
+        const X = Math.floor(x) & 255;
+        const Y = Math.floor(y) & 255;
+        const xf = x - Math.floor(x);
+        const yf = y - Math.floor(y);
+        const u = fade(xf);
+        const v = fade(yf);
+
+        const aa = perm[perm[X] + Y];
+        const ab = perm[perm[X] + Y + 1];
+        const ba = perm[perm[X + 1] + Y];
+        const bb = perm[perm[X + 1] + Y + 1];
+
+        const x1 = lerp(grad(aa, xf, yf), grad(ba, xf - 1, yf), u);
+        const x2 = lerp(grad(ab, xf, yf - 1), grad(bb, xf - 1, yf - 1), u);
+        return lerp(x1, x2, v) * 0.45;
+      }
+
+      /* Bảng tra cứu các trường hợp Marching Squares (0..15) */
+      const MS_EDGES = [
+        [], [[3, 2]], [[2, 1]], [[3, 1]],
+        [[1, 0]], [[3, 0], [1, 2]], [[2, 0]], [[3, 0]],
+        [[0, 3]], [[0, 2]], [[0, 1], [2, 3]], [[0, 1]],
+        [[1, 3]], [[1, 2]], [[2, 3]], []
+      ];
+
+      let width = 0;
+      let height = 0;
+      let cols = 0;
+      let rows = 0;
+      let cellSize = 22;
+      let field = new Float32Array(0);
+      const contourLevels = [-0.52, -0.40, -0.28, -0.16, -0.04, 0.08, 0.20, 0.32, 0.44, 0.56];
+
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        cellSize = width < 640 ? 20 : 24;
+        cols = Math.ceil(width / cellSize) + 2;
+        rows = Math.ceil(height / cellSize) + 2;
+        field = new Float32Array(cols * rows);
+      }
+
+      resize();
+      window.addEventListener("resize", resize);
+
+      let startTime = performance.now();
+
+      function render(now) {
+        requestAnimationFrame(render);
+        if (document.hidden) return;
+
+        const t = (now - startTime) * 0.001;
+        const isLight = root.getAttribute("data-theme") === "light";
+
+        /* Nhịp ánh sáng LED đồng bộ toàn bộ các đường vân theo chu kỳ chuyển động */
+        const driftX1 = t * 0.055;
+        const driftY1 = t * 0.032;
+        const driftX2 = -t * 0.042;
+        const driftY2 = t * 0.048;
+
+        const ledWave = (Math.sin(t * 1.55) + 1) * 0.5;
+        const ledPulse = Math.pow(ledWave, 2.25);
+
+        /* Nền tối sâu (Chế độ Tối) hoặc nền sáng tối giản (Chế độ Sáng) */
+        ctx.fillStyle = isLight ? "#f3f5f8" : "#050608";
+        ctx.fillRect(0, 0, width, height);
+
+        /* Tính trường độ cao địa hình mượt cho toàn khung hình */
+        const scale1 = 0.0032;
+        const scale2 = 0.0064;
+        for (let j = 0; j < rows; j++) {
+          const py = j * cellSize;
+          const rowOffset = j * cols;
+          for (let i = 0; i < cols; i++) {
+            const px = i * cellSize;
+            const n1 = perlin2D(px * scale1 + driftX1, py * scale1 + driftY1);
+            const n2 = perlin2D(px * scale2 + driftX2 + 17.3, py * scale2 + driftY2 + 9.1);
+            field[rowOffset + i] = n1 * 0.72 + n2 * 0.34;
+          }
+        }
+
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+
+        /* Vẽ từng mức đường đồng mức với ánh sáng LED nháy đồng bộ */
+        for (let lIdx = 0; lIdx < contourLevels.length; lIdx++) {
+          const level = contourLevels[lIdx];
+          const isMajor = lIdx % 3 === 0;
+
+          const baseAlpha = isLight ? (isMajor ? 0.14 : 0.08) : (isMajor ? 0.15 : 0.08);
+          const peakBoost = isLight ? (isMajor ? 0.44 : 0.25) : (isMajor ? 0.48 : 0.26);
+          const alpha = baseAlpha + ledPulse * peakBoost;
+
+          ctx.strokeStyle = isLight
+            ? `rgba(8, 10, 14, ${alpha.toFixed(3)})`
+            : `rgba(255, 255, 255, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = (isMajor ? 1.35 : 0.9) + ledPulse * (isMajor ? 0.9 : 0.5);
+
+          ctx.shadowColor = isLight
+            ? `rgba(8, 10, 14, ${(0.12 + ledPulse * 0.36).toFixed(3)})`
+            : `rgba(255, 255, 255, ${(0.25 + ledPulse * 0.68).toFixed(3)})`;
+          ctx.shadowBlur = isMajor ? 3 + ledPulse * 14 : 1 + ledPulse * 8;
+
+          ctx.beginPath();
+          for (let j = 0; j < rows - 1; j++) {
+            const y0 = j * cellSize;
+            const y1 = y0 + cellSize;
+            const r0 = j * cols;
+            const r1 = r0 + cols;
+
+            for (let i = 0; i < cols - 1; i++) {
+              const v0 = field[r0 + i];
+              const v1 = field[r0 + i + 1];
+              const v2 = field[r1 + i + 1];
+              const v3 = field[r1 + i];
+
+              const code =
+                (v0 >= level ? 8 : 0) |
+                (v1 >= level ? 4 : 0) |
+                (v2 >= level ? 2 : 0) |
+                (v3 >= level ? 1 : 0);
+
+              if (code === 0 || code === 15) continue;
+
+              const x0 = i * cellSize;
+              const x1 = x0 + cellSize;
+              const segs = MS_EDGES[code];
+
+              for (let s = 0; s < segs.length; s++) {
+                const eA = segs[s][0];
+                const eB = segs[s][1];
+
+                const pA = interpEdge(eA, x0, y0, x1, y1, v0, v1, v2, v3, level);
+                const pB = interpEdge(eB, x0, y0, x1, y1, v0, v1, v2, v3, level);
+
+                ctx.moveTo(pA[0], pA[1]);
+                ctx.lineTo(pB[0], pB[1]);
+              }
+            }
+          }
+          ctx.stroke();
+        }
+
+        ctx.shadowBlur = 0;
+      }
+
+      function interpEdge(edge, x0, y0, x1, y1, v0, v1, v2, v3, level) {
+        let t = 0.5;
+        if (edge === 0) {
+          t = (level - v0) / (v1 - v0 || 1e-6);
+          return [x0 + t * (x1 - x0), y0];
+        }
+        if (edge === 1) {
+          t = (level - v1) / (v2 - v1 || 1e-6);
+          return [x1, y0 + t * (y1 - y0)];
+        }
+        if (edge === 2) {
+          t = (level - v3) / (v2 - v3 || 1e-6);
+          return [x0 + t * (x1 - x0), y1];
+        }
+        t = (level - v0) / (v3 - v0 || 1e-6);
+        return [x0, y0 + t * (y1 - y0)];
+      }
+
+      requestAnimationFrame(render);
+    })();
+
+    /* ==========================================================================
+       6. HIỆU ỨNG PHÓNG TO KHI NHẤN (CLICK-TO-ZOOM)
+          - Thẻ thường & thẻ Spotify: zoom giữ nguyên node DOM để nhạc không bị ngắt
+          - Bảng Thời gian biểu: chỉ zoom duy nhất ô được nhấp kèm rõ Thứ & Khung giờ
+       ========================================================================== */
+    (function initClickToZoom() {
+      const backdrop = document.getElementById("zoom-backdrop");
+      const cellStage = document.getElementById("zoom-cell-stage");
+
+      let activeMode = null; /* 'card' | 'cell' | null */
+      let activeCard = null;
+      let activeSpacer = null;
+      let activeCell = null;
+      let origLeft = 0;
+      let origTop = 0;
+      let isAnimating = false;
+
+      function isInteractiveTarget(target) {
+        return Boolean(target.closest("a, button, iframe, input, textarea, select"));
+      }
+
+      function openCardZoom(card) {
+        if (isAnimating) return;
+        isAnimating = true;
+
+        const rect = card.getBoundingClientRect();
+        const cs = window.getComputedStyle(card);
+        origLeft = rect.left;
+        origTop = rect.top;
+
+        /* Chèn phần tử giữ chỗ để lưới/bố cục phía sau không bị xê dịch */
+        const spacer = document.createElement("div");
+        spacer.className = "zoom-spacer";
+        spacer.style.width = `${rect.width}px`;
+        spacer.style.height = `${rect.height}px`;
+        if (cs.gridColumn && cs.gridColumn !== "auto") {
+          spacer.style.gridColumn = cs.gridColumn;
+        }
+        card.parentNode.insertBefore(spacer, card);
+
+        /* Đặt thẻ tại đúng vị trí ban đầu theo tọa độ khung nhìn */
+        card.style.position = "fixed";
+        card.style.left = `${origLeft}px`;
+        card.style.top = `${origTop}px`;
+        card.style.width = `${rect.width}px`;
+        card.style.height = `${rect.height}px`;
+        card.style.margin = "0";
+        card.style.transform = "translate3d(0, 0, 0) scale(1)";
+        card.classList.add("is-zoomed-card");
+
+        /* Ép trình duyệt cập nhật khung hình trước khi chuyển động tới giữa màn hình */
+        card.getBoundingClientRect();
+
+        const maxW = window.innerWidth * 0.92;
+        const maxH = window.innerHeight * 0.88;
+        const maxZoom = rect.height < 160 ? 1.45 : 1.28;
+        const fitScale = Math.min(maxW / rect.width, maxH / rect.height);
+        const targetScale = fitScale >= 1.03 ? Math.min(fitScale, maxZoom) : Math.max(fitScale, 0.96);
+
+        const cardCenterX = origLeft + rect.width / 2;
+        const cardCenterY = origTop + rect.height / 2;
+        const dx = window.innerWidth / 2 - cardCenterX;
+        const dy = window.innerHeight / 2 - cardCenterY;
+
+        backdrop.classList.add("is-active");
+        backdrop.setAttribute("aria-hidden", "false");
+
+        requestAnimationFrame(() => {
+          card.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(${targetScale.toFixed(4)})`;
+          setTimeout(() => {
+            isAnimating = false;
+          }, 380);
+        });
+
+        activeMode = "card";
+        activeCard = card;
+        activeSpacer = spacer;
+      }
+
+      function closeCardZoom() {
+        if (!activeCard || isAnimating) return;
+        isAnimating = true;
+
+        const card = activeCard;
+        const spacer = activeSpacer;
+        const targetRect = spacer.getBoundingClientRect();
+        const deltaX = targetRect.left - origLeft;
+        const deltaY = targetRect.top - origTop;
+
+        backdrop.classList.remove("is-active");
+        backdrop.setAttribute("aria-hidden", "true");
+        card.style.transform = `translate3d(${deltaX.toFixed(1)}px, ${deltaY.toFixed(1)}px, 0) scale(1)`;
+
+        const cleanup = () => {
+          card.classList.remove("is-zoomed-card");
+          card.style.position = "";
+          card.style.left = "";
+          card.style.top = "";
+          card.style.width = "";
+          card.style.height = "";
+          card.style.margin = "";
+          card.style.transform = "";
+          if (spacer && spacer.parentNode) {
+            spacer.parentNode.removeChild(spacer);
+          }
+          activeMode = null;
+          activeCard = null;
+          activeSpacer = null;
+          isAnimating = false;
+        };
+
+        setTimeout(cleanup, 390);
+      }
+
+      function openCellZoom(cell) {
+        if (isAnimating) return;
+        isAnimating = true;
+
+        const rect = cell.getBoundingClientRect();
+        cell.classList.add("is-cell-source");
+
+        const table = cell.closest("table");
+        const row = cell.parentElement;
+        const colIndex = cell.cellIndex;
+        const isTheadCell = row && row.parentElement && row.parentElement.tagName === "THEAD";
+        const isRowHeader = cell.tagName === "TH" && !isTheadCell;
+
+        let metaLabel = "";
+        const contentText = cell.textContent.trim();
+
+        if (!isTheadCell && !isRowHeader && table) {
+          const dayHeaders = table.querySelectorAll("thead th");
+          const dayText = dayHeaders[colIndex] ? dayHeaders[colIndex].textContent.trim() : "";
+          const timeHeader = row.querySelector("th");
+          const timeText = timeHeader ? timeHeader.textContent.trim() : "";
+          if (dayText && timeText) {
+            metaLabel = `${dayText} • ${timeText}`;
+          }
+        } else if (isRowHeader) {
+          metaLabel = "Khung giờ";
+        } else if (isTheadCell && colIndex > 0) {
+          metaLabel = "Ngày trong tuần";
+        }
+
+        cellStage.innerHTML = "";
+        if (metaLabel) {
+          const metaEl = document.createElement("div");
+          metaEl.className = "zoom-cell-meta";
+          metaEl.textContent = metaLabel;
+          cellStage.appendChild(metaEl);
+        }
+        const contentEl = document.createElement("div");
+        contentEl.className = "zoom-cell-content";
+        contentEl.textContent = contentText;
+        cellStage.appendChild(contentEl);
+
+        cellStage.classList.add("is-visible");
+
+        const stageRect = cellStage.getBoundingClientRect();
+        const scaleX = Math.max(0.25, rect.width / stageRect.width);
+        const scaleY = Math.max(0.25, rect.height / stageRect.height);
+        const fromDx = rect.left + rect.width / 2 - window.innerWidth / 2;
+        const fromDy = rect.top + rect.height / 2 - window.innerHeight / 2;
+
+        cellStage.style.transition = "none";
+        cellStage.style.opacity = "0.65";
+        cellStage.style.transform = `translate3d(calc(-50% + ${fromDx.toFixed(1)}px), calc(-50% + ${fromDy.toFixed(1)}px), 0) scale(${scaleX.toFixed(3)}, ${scaleY.toFixed(3)})`;
+
+        cellStage.getBoundingClientRect();
+
+        backdrop.classList.add("is-active");
+        backdrop.setAttribute("aria-hidden", "false");
+
+        requestAnimationFrame(() => {
+          cellStage.style.transition = "";
+          cellStage.style.opacity = "1";
+          cellStage.style.transform = "translate3d(-50%, -50%, 0) scale(1)";
+          setTimeout(() => {
+            isAnimating = false;
+          }, 370);
+        });
+
+        activeMode = "cell";
+        activeCell = cell;
+      }
+
+      function closeCellZoom() {
+        if (!activeCell || isAnimating) return;
+        isAnimating = true;
+
+        const cell = activeCell;
+        const rect = cell.getBoundingClientRect();
+        const stageWidth = cellStage.offsetWidth || 320;
+        const stageHeight = cellStage.offsetHeight || 150;
+        const scaleX = Math.max(0.25, rect.width / stageWidth);
+        const scaleY = Math.max(0.25, rect.height / stageHeight);
+        const toDx = rect.left + rect.width / 2 - window.innerWidth / 2;
+        const toDy = rect.top + rect.height / 2 - window.innerHeight / 2;
+
+        backdrop.classList.remove("is-active");
+        backdrop.setAttribute("aria-hidden", "true");
+        cellStage.style.opacity = "0";
+        cellStage.style.transform = `translate3d(calc(-50% + ${toDx.toFixed(1)}px), calc(-50% + ${toDy.toFixed(1)}px), 0) scale(${scaleX.toFixed(3)}, ${scaleY.toFixed(3)})`;
+
+        setTimeout(() => {
+          cellStage.classList.remove("is-visible");
+          cellStage.innerHTML = "";
+          cellStage.style.transform = "";
+          cellStage.style.opacity = "";
+          cell.classList.remove("is-cell-source");
+          activeMode = null;
+          activeCell = null;
+          isAnimating = false;
+        }, 360);
+      }
+
+      function closeActiveZoom() {
+        if (activeMode === "card") closeCardZoom();
+        else if (activeMode === "cell") closeCellZoom();
+      }
+
+      /* Lắng nghe sự kiện nhấp cho các thẻ phóng to */
+      document.querySelectorAll("[data-zoomable]").forEach((card) => {
+        card.addEventListener("click", (event) => {
+          if (activeMode === "card" && activeCard === card) {
+            closeCardZoom();
+            return;
+          }
+          if (activeMode) {
+            closeActiveZoom();
+            return;
+          }
+          if (isInteractiveTarget(event.target)) return;
+          const sel = window.getSelection();
+          if (sel && sel.toString().trim().length > 0) return;
+
+          openCardZoom(card);
+        });
+      });
+
+      /* Lắng nghe sự kiện nhấp cho từng ô riêng lẻ trong bảng Thời gian biểu */
+      document.querySelectorAll("[data-zoom-cell]").forEach((cell) => {
+        cell.addEventListener("click", () => {
+          if (activeMode) {
+            closeActiveZoom();
+            return;
+          }
+          const sel = window.getSelection();
+          if (sel && sel.toString().trim().length > 0) return;
+
+          openCellZoom(cell);
+        });
+      });
+
+      backdrop.addEventListener("click", closeActiveZoom);
+      cellStage.addEventListener("click", closeActiveZoom);
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          closeActiveZoom();
+          const drawer = document.getElementById("mobile-drawer");
+          const menuBtn = document.getElementById("mobile-menu-btn");
+          if (drawer.classList.contains("is-open")) {
+            drawer.classList.remove("is-open");
+            menuBtn.setAttribute("aria-expanded", "false");
+          }
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
+
+```
